@@ -1,0 +1,21 @@
+{
+ "updated": "2027-01-02T12:25:40.548Z",
+ "patch": "Teamfight Tactics patch 19.2",
+ "set": "TFTSet19",
+ "statsUpdated": "2027-01-02T12:24:54.829Z",
+ "comps": [
+  "Renegade Qiyana",
+  "Trickshot Draven",
+  "Bodyguard Jax",
+  "Pentakill Mordekaiser Garen",
+  "Swiftstriker Kayle",
+  "Prodigy Malzahar",
+  "Juggernaut Vayne",
+  "Ionic Spark Jinx",
+  "Juggernaut Ashe",
+  "Trickshot Kai'Sa",
+  "Slayer Viego",
+  "Gu Feng Xayah"
+ ],
+ "lessons": 9
+}
